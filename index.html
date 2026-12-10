@@ -182,7 +182,7 @@ nav{position:fixed;top:0;width:100%;background:rgba(255,255,255,0.97);backdrop-f
 .cta-section h2{font-size:48px;color:white;margin-bottom:16px;}
 .cta-section h2 em{color:var(--gold);}
 .cta-section p{color:rgba(255,255,255,.8);font-size:18px;max-width:500px;margin:0 auto 36px;font-weight:300;}
-.cta-btns{display:flex;gap:16px;justify-content:center;}
+.cta-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
 .btn-gold{background:var(--gold);color:var(--green);border:none;padding:16px 36px;border-radius:6px;font-size:16px;font-weight:700;cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;}
 .btn-gold:hover{background:var(--gold-light);transform:translateY(-2px);}
 .btn-white-outline{background:transparent;color:white;border:2px solid rgba(255,255,255,.5);padding:14px 36px;border-radius:6px;font-size:16px;font-weight:600;cursor:pointer;transition:all .2s;font-family:'DM Sans',sans-serif;}
@@ -319,6 +319,13 @@ footer{background:#111;color:white;padding:60px 2rem 30px;}
 @keyframes carrierScroll{from{transform:translateX(0);}to{transform:translateX(-50%);}}
 @media(max-width:768px){.carrier-card img{width:165px;height:90px;}}
 .nav-links a.nav-cta,.nav-links a.nav-cta:hover{color:#fff !important;}/*cta-white-fix*/
+/* Book-a-Call buttons (Gregory 10 Dec 2026) */
+.nav-links a.nav-book{white-space:nowrap;background:var(--gold);color:var(--green) !important;padding:10px 18px;border-radius:6px;font-weight:700;font-size:14px;}
+.nav-links a.nav-book:hover{background:var(--gold-light);}
+@media(max-width:900px){.nav-links a.nav-book{margin:8px 24px;justify-content:center;text-align:center;}}
+.book-sticky{position:fixed;left:20px;bottom:20px;z-index:900;background:var(--gold);color:var(--green);font-weight:700;font-size:14px;padding:12px 18px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);text-decoration:none;font-family:'DM Sans',sans-serif;}
+.book-sticky:hover{background:var(--gold-light);}
+@media(max-width:600px){.book-sticky{left:12px;bottom:12px;padding:10px 14px;font-size:13px;}}
 </style>
 <style id="blue-rebrand">.hero{background:#06224f url('https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=2400&q=80') center/cover no-repeat !important;background-attachment:fixed !important;position:relative}.hero>*{position:relative;z-index:2}.hero::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(6,34,79,.80),rgba(8,43,99,.45) 60%,rgba(245,247,250,.95))}.hero h1,.hero h2,.hero p,.hero .hero-inner,.hero-badge{color:#fff !important}.hero-badge{background:rgba(255,255,255,.16) !important;border:1px solid rgba(255,255,255,.45) !important;color:#fff !important}.logo-circle{background:none !important;width:auto !important;height:auto !important;border-radius:0 !important;font-size:0 !important;line-height:0 !important;display:inline-flex;align-items:center}.logo-circle img{height:42px;width:auto;display:block}.hero{min-height:100vh !important;display:flex !important;align-items:center !important;padding:120px 2rem 90px !important}.hero .btn-outline{color:#fff !important;border-color:rgba(255,255,255,.85) !important;background:rgba(255,255,255,.10) !important}.hero .btn-outline:hover{background:rgba(255,255,255,.22) !important}.hero .stat-card,.hero .card{background:rgba(255,255,255,.96) !important}.hero .stat-card p{color:#5b6678 !important;text-shadow:none !important}.hero .stat-card .val{color:#082B63 !important;text-shadow:none !important}.hero .stat-card .val span{color:#D4A12B !important}</style>
 <link rel="canonical" href="https://pacificridgeway.com/"/>
@@ -358,6 +365,7 @@ window.addEventListener('message',function(e){if(e.data&&e.data.event==='calendl
       <a href="#contact">Contact</a>
       <a href="https://ridgecrm-production.up.railway.app" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:6px;"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg> Agent Login</a>
       <a href="/grader/" style="display:inline-flex;align-items:center;gap:6px;"><svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9 4h6v2H9z"/><path d="M9 11h6"/><path d="M9 15h4"/></svg> Illustration Grader</a>
+      <a href="https://calendly.com/gregorystevenson/phone-call-with-agent?utm_source=pacificridgeway&amp;utm_medium=website&amp;utm_content=nav" target="_blank" rel="noopener" class="nav-book">Book a Call</a>
       <a href="#contact" class="nav-cta">Get Free Quote</a>
     </div>
   </div>
@@ -371,6 +379,7 @@ window.addEventListener('message',function(e){if(e.data&&e.data.event==='calendl
       <p>50+ licensed agents. $250K+ paid out every quarter. Comprehensive financial solutions from life insurance to trust planning — all under one roof.</p>
       <div class="hero-btns">
         <a class="btn-primary" href="#contact">Get My Free Quote</a>
+        <a class="btn-gold" href="https://calendly.com/gregorystevenson/phone-call-with-agent?utm_source=pacificridgeway&amp;utm_medium=website&amp;utm_content=hero" target="_blank" rel="noopener">Book a 15-Min Call</a>
         <a class="btn-outline" href="#products">See All Products</a>
       </div>
     </div>
@@ -743,10 +752,13 @@ window.addEventListener('message',function(e){if(e.data&&e.data.event==='calendl
     <p>Join thousands of families who trust Pacific Ridgeway with their financial future.</p>
     <div class="cta-btns">
       <a class="btn-gold" href="#contact">Get My Free Quote</a>
+      <a class="btn-white-outline" href="https://calendly.com/gregorystevenson/phone-call-with-agent?utm_source=pacificridgeway&amp;utm_medium=website&amp;utm_content=bottom" target="_blank" rel="noopener">Book a 15-Min Call</a>
       <button class="btn-white-outline" onclick="openChat()">Talk to Our AI Agent</button>
     </div>
   </div>
 </section>
+
+<a class="book-sticky" href="https://calendly.com/gregorystevenson/phone-call-with-agent?utm_source=pacificridgeway&amp;utm_medium=website&amp;utm_content=sticky" target="_blank" rel="noopener" aria-label="Book a 15-minute call">📞 Book a Call</a>
 
 <footer>
   <div class="footer-inner">
