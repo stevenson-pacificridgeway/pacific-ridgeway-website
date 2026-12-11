@@ -9,3 +9,5 @@
   Access-Control-Allow-Origin: *
 /guides/*
   Access-Control-Allow-Origin: *
+/indexed-annuity-secrets.pdf
+  X-Robots-Tag: noindex, nofollow
