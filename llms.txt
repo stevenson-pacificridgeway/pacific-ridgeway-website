@@ -6,18 +6,18 @@ Pacific Ridgeway helps families protect, grow and distribute their wealth, and t
 
 ## Core pages
 - [Home](https://pacificridgeway.com/): Who we are, services, leadership team and free consultation
-- [The book: Indexed Annuity Secrets](https://pacificridgeway.com/book.html): Gregory Stevenson's plain-English guide to indexed annuities
+- [The book: Indexed Annuity Secrets](https://pacificridgeway.com/indexed-annuity-secrets-book.html): Gregory Stevenson's plain-English guide to 401(k) fees, pensions and indexed annuities
 
 ## Insurance
-- [Annuities](https://pacificridgeway.com/products/annuities.html): Fixed and fixed indexed annuities for safe growth and lifetime income
-- [IUL (Indexed Universal Life)](https://pacificridgeway.com/products/iul.html): Permanent life insurance with index-linked cash value
+- [Annuities](https://pacificridgeway.com/products/annuities.html): Fixed, variable and fixed indexed annuities, caps, the 0% floor and lifetime income
+- [IUL (Indexed Universal Life)](https://pacificridgeway.com/products/iul.html): Permanent life insurance with index-linked cash value, including Pacific Life IUL
 - [Whole Life](https://pacificridgeway.com/products/whole-life.html): Guaranteed permanent life insurance and cash value
 - [Life Insurance](https://pacificridgeway.com/products/life-insurance.html): Term and permanent coverage compared
 - [Final Expense](https://pacificridgeway.com/products/final-expense.html): Small whole life policies for funeral and end-of-life costs
 - [Health Insurance](https://pacificridgeway.com/products/health-insurance.html)
 
 ## Planning
-- [Retirement Planning](https://pacificridgeway.com/products/retirement-planning.html)
+- [Retirement Planning](https://pacificridgeway.com/products/retirement-planning.html): Retirement income planning in five steps
 - [Tax Planning](https://pacificridgeway.com/products/tax-planning.html)
 - [Estate Planning](https://pacificridgeway.com/products/estate-planning.html)
 - [Trust Planning](https://pacificridgeway.com/products/trust-planning.html)
