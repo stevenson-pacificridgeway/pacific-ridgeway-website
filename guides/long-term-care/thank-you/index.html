@@ -63,6 +63,14 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold)}
 .foot a{display:block;color:var(--mut);font-size:14px;margin-bottom:10px;transition:color .2s}
 .foot a:hover{color:#fff}
 .foot-btm{max-width:1180px;margin:34px auto 0;padding-top:20px;border-top:1px solid var(--line);color:#7c8aa3;font-size:12.5px;line-height:1.7}
+.grid{grid-template-columns:1fr 1fr}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.dlrow{display:flex;align-items:center;gap:22px;margin:22px 0 26px}
+.dlrow .dl{margin:0}
+.mini{width:92px;height:119px;flex:none;overflow:hidden;border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.mini .cover{width:340px;max-width:none;transform:scale(.2706);transform-origin:0 0;box-shadow:none}
+.vid p{color:#fff;font-size:18px;font-weight:700;margin:0 0 12px}
+.vid video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#082B63;box-shadow:0 30px 70px rgba(0,0,0,.5)}
 </style>
 </head>
 <body>
@@ -87,14 +95,8 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold)}
 <div class="eyebrow">You're all set</div>
 <h1 class="serif">Your guide is <em>ready.</em></h1>
 <p class="sub">Download it now and save it to your phone or computer.</p>
-<a class="dl" href="/guides/long-term-care/long-term-care-guide-derick.pdf" target="_blank" rel="noopener">Download the Free Guide (PDF)</a>
-<p class="callline">Want to see what this could look like for you? Book a free 15-minute call with Derick.</p>
-<div class="ghosts">
-<a class="ghost" href="https://calendly.com/derickguyton0528/long-term-care-strategies-meeting" target="_blank" rel="noopener">Book a 15-minute call</a>
-<a class="ghost" href="tel:+16783710683">Call 678-371-0683</a>
-</div>
-</div>
-<div class="coverwrap">
+<div class="dlrow">
+<div class="mini" aria-hidden="true">
 <div class="cover">
 <div class="mtn"></div>
 <div class="in">
@@ -105,6 +107,18 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold)}
 <div class="cby">By <b>Derick Guyton, CLTC</b><br>Long-Term Care Specialist, Pacific Ridgeway Insurance Solutions &middot; 678-371-0683</div>
 </div>
 </div>
+</div>
+<a class="dl" href="/guides/long-term-care/long-term-care-guide-derick.pdf" target="_blank" rel="noopener">Download the Free Guide (PDF)</a>
+</div>
+<p class="callline">Want to see what this could look like for you? Book a free 15-minute call with Derick.</p>
+<div class="ghosts">
+<a class="ghost" href="https://calendly.com/derickguyton0528/long-term-care-strategies-meeting" target="_blank" rel="noopener">Book a 15-minute call</a>
+<a class="ghost" href="tel:+16783710683">Call 678-371-0683</a>
+</div>
+</div>
+<div class="vid" id="vid">
+<p>Long-term care, explained in one minute</p>
+<video controls playsinline preload="metadata" poster="/videos/long-term-care-explained.jpg" src="/videos/long-term-care-explained.mp4" onerror="document.getElementById('vid').style.display='none'"></video>
 </div>
 </div>
 </section>
