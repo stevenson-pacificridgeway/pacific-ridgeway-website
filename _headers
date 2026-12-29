@@ -4,13 +4,14 @@
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin
   Permissions-Policy: camera=(), microphone=(), geolocation=(), usb=(), interest-cohort=()
-  Content-Security-Policy: frame-ancestors 'self' https://ridgecrm-production.up.railway.app; object-src 'none'; base-uri 'self'; upgrade-insecure-requests
+  Content-Security-Policy: frame-ancestors 'self' https://ridgecrm-production.up.railway.app; object-src 'self'; base-uri 'self'; upgrade-insecure-requests
 /img/ltc/*
   Access-Control-Allow-Origin: *
 /guides/*
   Access-Control-Allow-Origin: *
 /indexed-annuity-secrets.pdf
   X-Robots-Tag: noindex, nofollow
+  Cache-Control: no-cache
 /*.vcf
   Content-Type: text/vcard; charset=utf-8
   Content-Disposition: attachment
