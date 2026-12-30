@@ -59,6 +59,14 @@ h1 em{font-style:italic;font-weight:600;color:var(--gold)}
 .foot a{display:block;color:var(--mut);font-size:14px;margin-bottom:10px;transition:color .2s}
 .foot a:hover{color:#fff}
 .foot-btm{max-width:1180px;margin:34px auto 0;padding-top:20px;border-top:1px solid var(--line);color:#7c8aa3;font-size:12.5px;line-height:1.7}
+.grid{grid-template-columns:1fr 1fr}
+@media(max-width:900px){.grid{grid-template-columns:1fr}}
+.dlrow{display:flex;align-items:center;gap:22px;margin:22px 0 26px}
+.dlrow .dl{margin:0}
+.mini{width:92px;height:119px;flex:none;overflow:hidden;border-radius:6px;box-shadow:0 12px 30px rgba(0,0,0,.45)}
+.mini .cover{width:340px;max-width:none;transform:scale(.2706);transform-origin:0 0;box-shadow:none}
+.vid p{color:#fff;font-size:18px;font-weight:700;margin:0 0 12px}
+.vid video{display:block;width:100%;aspect-ratio:16/9;border-radius:14px;background:#082B63;box-shadow:0 30px 70px rgba(0,0,0,.5)}
 </style>
 <!-- PR tracking: GA4 + Meta Pixel + lead events -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-H8N4L0ZKGY"></script>
@@ -87,14 +95,8 @@ window.addEventListener('message',function(e){if(e.data&&e.data.event==='calendl
       <div class="eyebrow">You're all set</div>
       <h1 class="serif">Your guide is <em>ready.</em></h1>
       <p class="sub">Download the Annuity Buyer&rsquo;s Guide now. We also emailed you a copy, and Gregory Stevenson will personally reach out within one business day.</p>
-      <a class="dl" href="/guides/Annuity/annuity-guide.pdf" target="_blank" rel="noopener">Download your free guide (PDF)</a>
-      <p class="callline">Want to know if an annuity fits your plan? Book a free 15-minute call with Gregory.</p>
-      <div class="ghosts">
-        <a class="ghost" href="https://calendly.com/gregorystevenson/annuity-call" target="_blank" rel="noopener">Book a 15-minute call</a>
-        <a class="ghost" href="tel:+16193748100">Call 619-374-8100</a>
-      </div>
-    </div>
-    <div class="coverwrap">
+      <div class="dlrow">
+        <div class="mini">
       <div class="cover">
         <div class="mtn"></div>
         <div class="in">
@@ -105,6 +107,18 @@ window.addEventListener('message',function(e){if(e.data&&e.data.event==='calendl
           <div class="cby">By <b>Gregory Stevenson</b><br>Retirement Income Specialist, Pacific Ridgeway Insurance Solutions &middot; 619-374-8100</div>
         </div>
       </div>
+        </div>
+        <a class="dl" href="/guides/Annuity/annuity-guide.pdf" target="_blank" rel="noopener">Download your free guide (PDF)</a>
+      </div>
+      <p class="callline">Want to know if an annuity fits your plan? Book a free 15-minute call with Gregory.</p>
+      <div class="ghosts">
+        <a class="ghost" href="https://calendly.com/gregorystevenson/annuity-call" target="_blank" rel="noopener">Book a 15-minute call</a>
+        <a class="ghost" href="tel:+16193748100">Call 619-374-8100</a>
+      </div>
+    </div>
+    <div class="vid" id="vid">
+      <p>Indexed annuities, explained in one minute</p>
+      <video controls playsinline preload="metadata" poster="/videos/annuity-explained.jpg" src="/videos/annuity-explained.mp4" onerror="document.getElementById('vid').style.display='none'"></video>
     </div>
   </div>
 </section>
